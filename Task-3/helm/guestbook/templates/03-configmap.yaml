@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: webapp-config
+  namespace: {{ .Values.namespace }}
+data:
+  APP_TITLE:        "MLOPS MENA Guestbook"
+  MYSQL_WRITE_HOST: "mysql-write-svc"
+  MYSQL_READ_HOST:  "mysql-read-svc"
+  MYSQL_PORT:       "3306"
+  MYSQL_USER:       "guestbook"
+  MYSQL_DATABASE:   "guestbook"
